@@ -1,0 +1,1 @@
+This org contains my project that are primarily vibe-coded. While I consider vibe-coding useful, it's very different from actual programming to me. Sometimes I review the code (especially when I want to PR it upstream), but mostly I guarantee nothing about code hosted here.
